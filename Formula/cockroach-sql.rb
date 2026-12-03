@@ -4,23 +4,23 @@
 class CockroachSql < Formula
   desc "Distributed SQL database shell"
   homepage "https://www.cockroachlabs.com"
-  version "26.4.1"
+  version "26.4.2"
 
   on_macos do
     on_intel do
-      url "https://binaries.cockroachdb.com/cockroach-sql-v26.4.1.darwin-10.9-amd64.tgz"
-      sha256 "544812b3904681293379052906e9478c98972d670945cd9d20813d256ed0ce2e"
+      url "https://binaries.cockroachdb.com/cockroach-sql-v26.4.2.darwin-10.9-amd64.tgz"
+      sha256 "e216d0b284877441923585b9abb2f5b1cc67eeb9c6578a25c7e08e30ec3bc128"
     end
     on_arm do
-      url "https://binaries.cockroachdb.com/cockroach-sql-v26.4.1.darwin-11.0-arm64.tgz"
-      sha256 "bc4e05933fcecfb13861d14a2f9f2f71aabd2b81dff7fab1b3c06cecc5a46c32"
+      url "https://binaries.cockroachdb.com/cockroach-sql-v26.4.2.darwin-11.0-arm64.tgz"
+      sha256 "8636b8edfbcb0fb1ddea4ee58ff85c75d9d1c81a2d55ddfc331751a1673532e3"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://binaries.cockroachdb.com/cockroach-sql-v26.4.1.linux-amd64.tgz"
-      sha256 "9a75cd9865a04df5bffbbe5930ece3c21a2fd49c1e602d7e3b6fc15787dde858"
+      url "https://binaries.cockroachdb.com/cockroach-sql-v26.4.2.linux-amd64.tgz"
+      sha256 "c575cfeb4757ebd93547e937c8048792752705cfaa83d29a54c4fd5ce9b1d4fa"
     end
   end
 
@@ -33,6 +33,6 @@ class CockroachSql < Formula
 
   test do
     output = shell_output("#{bin}/cockroach-sql --version")
-    assert_match "26.4.1", output
+    assert_match "26.4.2", output
   end
 end
