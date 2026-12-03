@@ -4,22 +4,22 @@
 class CockroachAT263 < Formula
   desc "Distributed SQL database"
   homepage "https://www.cockroachlabs.com"
-  version "26.3.6"
+  version "26.3.7"
   on_macos do
     on_intel do
-      url "https://binaries.cockroachdb.com/cockroach-v26.3.6.darwin-10.9-amd64.tgz"
-      sha256 "4d6c929069ea9efea43f8b82a1cf77dec7f444598dbb009fcbb215e349619464"
+      url "https://binaries.cockroachdb.com/cockroach-v26.3.7.darwin-10.9-amd64.tgz"
+      sha256 "809d673e9c70453dfee971a0befa66d42d06a40eec703f1dca56d4423fe452ee"
     end
     on_arm do
-      url "https://binaries.cockroachdb.com/cockroach-v26.3.6.darwin-11.0-arm64.tgz"
-      sha256 "82a2fb6bd899a77221038b725273e357ae7748c7f04fbd534e6c0505b1571422"
+      url "https://binaries.cockroachdb.com/cockroach-v26.3.7.darwin-11.0-arm64.tgz"
+      sha256 "a3a1d4e4a08e87d235cda84ff7cdcac87d4c25860c5e01f5a1c3848eb32ebb6a"
     end
   end
   on_linux do
     depends_on "patchelf" => :install
     on_intel do
-      url "https://binaries.cockroachdb.com/cockroach-v26.3.6.linux-amd64.tgz"
-      sha256 "56ee516b9c090295939531b5eff6b2454f4cdd42d63724fe35e055aefc59c861"
+      url "https://binaries.cockroachdb.com/cockroach-v26.3.7.linux-amd64.tgz"
+      sha256 "1ed5945af676e489640cacf6c343347749c53ebf66f6f53eb34b264e053c4bc2"
     end
   end
 
